@@ -1,0 +1,36 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Build & packaging artifacts (uv_build / wheels)
+build/
+dist/
+*.egg-info/
+.eggs/
+*.whl
+
+# Notebooks
+.ipynb_checkpoints/
+
+# OS & editors
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
