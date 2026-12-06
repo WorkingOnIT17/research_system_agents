@@ -1,0 +1,1 @@
+from .web_tools import web_scrape,web_search
